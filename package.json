@@ -1,0 +1,23 @@
+{
+  "name": "novaflow",
+  "version": "1.0.0",
+  "description": "NovaFlow - navegador de escritorio oscuro y minimalista",
+  "main": "main.js",
+  "author": "NovaFlow",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --publish never"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.novaflow.browser",
+    "productName": "NovaFlow",
+    "files": ["main.js", "preload.js", "index.html", "styles.css", "renderer.js", "package.json"],
+    "win": { "target": "nsis" },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true }
+  }
+}
